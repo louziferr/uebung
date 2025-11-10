@@ -1,3 +1,3 @@
 ## Test
 
-Das ist mein Readme.
+Das ist mein Read-Me.
